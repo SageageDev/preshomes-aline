@@ -2,9 +2,9 @@
 /**
  * Plugin Name: Presbyterian Homes - Gravity Forms to Aline CRM
  * Plugin URI: https://github.com/SageageDev/preshomes-aline
- * Author: Aaron DeMent
+ * Author: SageAge
  * Author URI: https://github.com/SageageDev/preshomes-aline
- * Description: Sends Presbyterian Homes Gravity Forms submissions to the Enquire/Aline CRM
+ * Description: Sends Presbyterian Homes Gravity Forms submissions to the Aline CRM
  * Version: 0.1.3
  * License: GPL2
  * License URL: http://www.gnu.org/licenses/gpl-2.0.txt
